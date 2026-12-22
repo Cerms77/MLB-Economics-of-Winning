@@ -6,7 +6,7 @@ An interactive, browser-based research dashboard exploring the relationship betw
 
 ## Live dashboard
 
-**[Open the interactive MLB Payroll Lab](https://mlb-payroll-lab.milanjcermak.chatgpt.site/)**
+**[Open the interactive MLB Payroll Lab](https://cerms77.github.io/MLB-Economics-of-Winning/)**
 
 The dashboard examines all 30 MLB franchises and the ten full seasons from 2016–2026 (2020 excluded). Select a franchise and season, then use the payroll simulator to model $10 million increments. The benchmark is 88.3 wins, the historical average of the final AL and NL wildcard qualification thresholds in the accompanying research sample.
 
